@@ -1,0 +1,4 @@
+numpy>=1.24
+opencv-python>=4.8
+# optional, only used for face detection if the OpenCV build lacks Haar cascades:
+# mediapipe
